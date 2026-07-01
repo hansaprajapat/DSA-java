@@ -1,3 +1,4 @@
+package Array;
 import java.util.*;
 public class TwoSum1{
     public static void main(String args[]){
